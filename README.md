@@ -114,6 +114,7 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 | [0002-add-two-numbers](https://github.com/RexyA05/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/RexyA05/Leetcode/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RexyA05/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0371-sum-of-two-integers](https://github.com/RexyA05/Leetcode/tree/master/0371-sum-of-two-integers) |
 ## Recursion
 |  |
 | ------- |
@@ -161,6 +162,7 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 ## Bit Manipulation
 |  |
 | ------- |
+| [0371-sum-of-two-integers](https://github.com/RexyA05/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0784-letter-case-permutation](https://github.com/RexyA05/Leetcode/tree/master/0784-letter-case-permutation) |
 ## Prefix Sum
 |  |

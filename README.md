@@ -162,6 +162,7 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/RexyA05/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0371-sum-of-two-integers](https://github.com/RexyA05/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0784-letter-case-permutation](https://github.com/RexyA05/Leetcode/tree/master/0784-letter-case-permutation) |
 ## Prefix Sum
@@ -197,4 +198,8 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RexyA05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/RexyA05/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->

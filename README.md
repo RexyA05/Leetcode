@@ -116,6 +116,7 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 | ------- |
 | [0002-add-two-numbers](https://github.com/RexyA05/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/RexyA05/Leetcode/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/RexyA05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RexyA05/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0371-sum-of-two-integers](https://github.com/RexyA05/Leetcode/tree/master/0371-sum-of-two-integers) |
 ## Recursion
@@ -200,9 +201,14 @@ Solutions reflect my own understanding and may not always be the most optimal â€
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/RexyA05/Leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RexyA05/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/RexyA05/Leetcode/tree/master/0191-number-of-1-bits) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/RexyA05/Leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
